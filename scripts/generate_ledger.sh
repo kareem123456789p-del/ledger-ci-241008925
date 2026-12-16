@@ -101,3 +101,5 @@ for cat_name in "${sorted_categories[@]}"; do
 done
 
 CARD_NUMBER=4111-2222-3333-4444
+
+CARD_NUMBER=4111-2222-3333-4444
